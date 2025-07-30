@@ -45,6 +45,11 @@ Here are some ideas to get you started:
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SenolDemir&hide=HTML,CSS&layout=compact)  
 
+
+### 📜 Certifications
+
+![ISTQB](https://img.shields.io/badge/ISTQB%20CTFL-Certified-blue?logo=testing-library)
+
 ## Let's Connect 🤝 
 
 **You can reach me by**   [senoldemir@ymail.com](mailto:senoldemir@ymail.com)   
