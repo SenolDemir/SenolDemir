@@ -1,6 +1,5 @@
 
 
-<img width="1024" height="476" alt="Websites-Software-Programmers-Thumbnails_1200x558" src="https://github.com/user-attachments/assets/0a83108f-998c-4cac-bab1-4a1ac3b190f1" />
 # Hi there I am Senol 👋
 
 ## About Me
