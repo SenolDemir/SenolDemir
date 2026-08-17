@@ -44,12 +44,6 @@ Here are some ideas to get you started:
 ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
 
 
-## Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SenolDemir&hide=HTML,CSS&layout=compact)  
-
-SenolDemir: ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical)
-
 
 ## Certifications
 
