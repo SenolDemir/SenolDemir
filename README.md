@@ -80,7 +80,7 @@ Here are some ideas to get you started:
 </a>
 
 <a href="https://www.credly.com/badges/c76e4f9c-6420-4555-90f5-6d356df3c788/public_url" target="_blank">
-  <img src="https://www.credly.com/badges/c76e4f9c-6420-4555-90f5-6d356df3c788/public_url" alt="AI Certification 2" width="110" />
+  <img src="https://images.credly.com/size/680x680/images/7fd5a03e-823f-4449-af43-59afe528f4ee/image.png" alt="AI Certification 2" width="110" />
 </a>
 
 </div>
