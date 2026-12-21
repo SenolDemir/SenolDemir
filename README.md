@@ -76,7 +76,7 @@ Here are some ideas to get you started:
   <img src="https://app.skillsclub.com/participants/196119/credentials/isqi-450989-25-CTFL_4-264512-12.png?ngsw-bypass=true&v=1775125354" alt="ISTQB CTFL" width="110" />
 </a>
 <a href="https://www.credly.com/badges/3d111eea-bfe8-4a0c-9de1-f6cdc6ea74e7/public_url" target="_blank">
-  <img src="https://www.credly.com/badges/3d111eea-bfe8-4a0c-9de1-f6cdc6ea74e7/public_url" alt="AI Certification 1" width="110" />
+  <img src="https://images.credly.com/images/3e199561-bc4a-4621-9361-340fc43d997e/Coursera_20Artificial_20Intelligence_20Essentials_20V2.png" alt="AI Certification 1" width="110" />
 </a>
 
 <a href="https://www.credly.com/badges/c76e4f9c-6420-4555-90f5-6d356df3c788/public_url" target="_blank">
