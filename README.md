@@ -25,7 +25,7 @@ Here are some ideas to get you started:
 
 ### 🛠️ Tools & Technologies
 
-### 🤖 AI-Augmented QA Workflow
+#### 🤖 AI-Augmented QA Workflow
 *Leveraging **Playwright MCP**, **Appium MCP**, and **GenAI** to accelerate test creation, debugging, and self-healing automation.*
 
 ![Playwright MCP](https://img.shields.io/badge/Playwright_MCP-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
@@ -67,6 +67,23 @@ Here are some ideas to get you started:
 </div>
 
 ---
+
+<div align="center">
+
+### 🏆 Certifications
+
+<a href="https://app.skillsclub.com/credential/253611-2c6589919571b86641c478172ca32c48d00659e718f7b8803f61e3e7420aff6b?locale=en&badge=true" target="_blank">
+  <img src="https://app.skillsclub.com/credential/253611-2c6589919571b86641c478172ca32c48d00659e718f7b8803f61e3e7420aff6b?locale=en&badge=true" alt="ISTQB CTFL" width="110" />
+</a>
+<a href="https://www.credly.com/badges/3d111eea-bfe8-4a0c-9de1-f6cdc6ea74e7/public_url" target="_blank">
+  <img src="https://www.credly.com/badges/3d111eea-bfe8-4a0c-9de1-f6cdc6ea74e7/public_url" alt="AI Certification 1" width="110" />
+</a>
+
+<a href="https://www.credly.com/badges/c76e4f9c-6420-4555-90f5-6d356df3c788/public_url" target="_blank">
+  <img src="https://www.credly.com/badges/c76e4f9c-6420-4555-90f5-6d356df3c788/public_url" alt="AI Certification 2" width="110" />
+</a>
+
+</div>
 
 ## Certifications
 
