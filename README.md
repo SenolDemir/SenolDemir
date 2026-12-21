@@ -88,11 +88,20 @@ Here are some ideas to get you started:
 
 </div>
 
+---
 
-## Let's Connect 🤝 
+<div align="center">
 
-**You can reach me by**   [senoldemir@ymail.com](mailto:senoldemir@ymail.com)   
-**You can connect with me on** [LinkedIn](https://www.linkedin.com/in/senoldemir)
+### 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/senoldemir/)
+&nbsp;&nbsp;
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:senoldemir@ymail.com)
+&nbsp;&nbsp;
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@senoldemir)
+
+</div>
+
  
 
 
