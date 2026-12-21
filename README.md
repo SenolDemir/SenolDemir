@@ -1,6 +1,6 @@
 
 
-# Hi there I am Senol 👋
+# Hi, I am Senol 👋
 
 ## About Me
 I'm a Software Development Engineer in Test (SDET) with a passion for testing and improving software quality. I have experience working with various testing methodologies, tools, and frameworks, and enjoy learning new things and collaborating with others to create better solutions. I'm always open to new ideas and challenges, and love being part of a team that values quality and innovation."
@@ -35,6 +35,7 @@ Here are some ideas to get you started:
 ![Perplexity](https://img.shields.io/badge/Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white)
 
 **Core Stack & Test Automation**  
+<br>
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -53,6 +54,7 @@ Here are some ideas to get you started:
 ![JDBC](https://img.shields.io/badge/JDBC-007396?style=for-the-badge&logo=java&logoColor=white)
 
 **CI/CD, DevOps & Collaboration Tools**  
+<br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
@@ -85,9 +87,6 @@ Here are some ideas to get you started:
 
 </div>
 
-## Certifications
-
-![ISTQB](https://img.shields.io/badge/ISTQB%20CTFL-Certified-blue?logo=testing-library)
 
 ## Let's Connect 🤝 
 
