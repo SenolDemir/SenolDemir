@@ -33,7 +33,7 @@ Here are some ideas to get you started:
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Perplexity](https://img.shields.io/badge/Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white)
-
+<br>
 **Core Stack & Test Automation**  
 <br>
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -52,7 +52,7 @@ Here are some ideas to get you started:
 ![Appium](https://img.shields.io/badge/Appium-662D91?style=for-the-badge&logo=appium&logoColor=white)
 ![Apache JMeter](https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white)
 ![JDBC](https://img.shields.io/badge/JDBC-007396?style=for-the-badge&logo=java&logoColor=white)
-
+<br>
 **CI/CD, DevOps & Collaboration Tools**  
 <br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -77,10 +77,11 @@ Here are some ideas to get you started:
 <a href="https://app.skillsclub.com/credential/253611-2c6589919571b86641c478172ca32c48d00659e718f7b8803f61e3e7420aff6b?locale=en&badge=true" target="_blank">
   <img src="https://app.skillsclub.com/participants/196119/credentials/isqi-450989-25-CTFL_4-264512-12.png?ngsw-bypass=true&v=1775125354&Expires=1884282162&Signature=VKXdYM3ypLl~VjWLXXUqrqkyTfuJmAOa8lvKU~7f23JNeAbKemKlLe1zSX1YIseeNM~ylyarqpl0JujyUqOvsne9rxKW7AJRTiRn3tUrZnVvdl5v2XtyUQWiIc0jOYolWvuemqBUrohuHIVbNpCpkbTEPFRm8QioSTpJp~u4W4j1Udh67a1UbMVsMZXkLlhN8oCfHeal-hGkObOFwjDTdlQxV6StaDGPOE6h7aT7lBBJxBfQHjwxkN9XAMhiLZbvz-RNq9q-2ZWIsaDUHRvsNZ3lQqBEVejF0uuttmhp5ohnLBJPrqF~XJuLzRmtqSamEieb2cEkjYzwlR7Lvzhfuw__&Key-Pair-Id=APKAJGVOLYFJFHV5FSSQ" alt="ISTQB CTFL" width="110" />
 </a>
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.credly.com/badges/3d111eea-bfe8-4a0c-9de1-f6cdc6ea74e7/public_url" target="_blank">
   <img src="https://images.credly.com/size/680x680/images/7fd5a03e-823f-4449-af43-59afe528f4ee/image.png" alt="AI Certification 1" width="110" />
 </a>
-
+&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.credly.com/badges/c76e4f9c-6420-4555-90f5-6d356df3c788/public_url" target="_blank">
   <img src="https://images.credly.com/size/680x680/images/7fd5a03e-823f-4449-af43-59afe528f4ee/image.png" alt="AI Certification 2" width="110" />
 </a>
