@@ -73,7 +73,7 @@ Here are some ideas to get you started:
 ### 🏆 Certifications
 
 <a href="https://app.skillsclub.com/credential/253611-2c6589919571b86641c478172ca32c48d00659e718f7b8803f61e3e7420aff6b?locale=en&badge=true" target="_blank">
-  <img src="https://app.skillsclub.com/credential/253611-2c6589919571b86641c478172ca32c48d00659e718f7b8803f61e3e7420aff6b?locale=en&badge=true" alt="ISTQB CTFL" width="110" />
+  <img src="https://app.skillsclub.com/participants/196119/credentials/isqi-450989-25-CTFL_4-264512-12.png?ngsw-bypass=true&v=1775125354" alt="ISTQB CTFL" width="110" />
 </a>
 <a href="https://www.credly.com/badges/3d111eea-bfe8-4a0c-9de1-f6cdc6ea74e7/public_url" target="_blank">
   <img src="https://www.credly.com/badges/3d111eea-bfe8-4a0c-9de1-f6cdc6ea74e7/public_url" alt="AI Certification 1" width="110" />
