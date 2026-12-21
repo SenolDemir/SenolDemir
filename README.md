@@ -73,7 +73,7 @@ Here are some ideas to get you started:
 ### 🏆 Certifications
 
 <a href="https://app.skillsclub.com/credential/253611-2c6589919571b86641c478172ca32c48d00659e718f7b8803f61e3e7420aff6b?locale=en&badge=true" target="_blank">
-  <img src="https://app.skillsclub.com/participants/196119/credentials/isqi-450989-25-CTFL_4-264512-12.png?ngsw-bypass=true&v=1775125354" alt="ISTQB CTFL" width="110" />
+  <img src="https://app.skillsclub.com/participants/196119/credentials/isqi-450989-25-CTFL_4-264512-12.png?ngsw-bypass=true&v=1775125354&Expires=1884282162&Signature=VKXdYM3ypLl~VjWLXXUqrqkyTfuJmAOa8lvKU~7f23JNeAbKemKlLe1zSX1YIseeNM~ylyarqpl0JujyUqOvsne9rxKW7AJRTiRn3tUrZnVvdl5v2XtyUQWiIc0jOYolWvuemqBUrohuHIVbNpCpkbTEPFRm8QioSTpJp~u4W4j1Udh67a1UbMVsMZXkLlhN8oCfHeal-hGkObOFwjDTdlQxV6StaDGPOE6h7aT7lBBJxBfQHjwxkN9XAMhiLZbvz-RNq9q-2ZWIsaDUHRvsNZ3lQqBEVejF0uuttmhp5ohnLBJPrqF~XJuLzRmtqSamEieb2cEkjYzwlR7Lvzhfuw__&Key-Pair-Id=APKAJGVOLYFJFHV5FSSQ" alt="ISTQB CTFL" width="110" />
 </a>
 <a href="https://www.credly.com/badges/3d111eea-bfe8-4a0c-9de1-f6cdc6ea74e7/public_url" target="_blank">
   <img src="https://images.credly.com/images/3e199561-bc4a-4621-9361-340fc43d997e/Coursera_20Artificial_20Intelligence_20Essentials_20V2.png" alt="AI Certification 1" width="110" />
