@@ -17,6 +17,21 @@ I'm a Software Development Engineer in Test (SDET) with a passion for testing an
 
 ---
 
+### Hi, I'm [Your Name] 👋
+
+I'm an **ISTQB® Certified SDET** who came to software quality through law and investigations. That background shapes how I test: I like digging into requirements, spotting the gaps between what’s written and what’s expected, and making sure nothing slips through the cracks.
+
+#### From Inspection to Software Quality
+- 🧪 **Hands-on QA & Testing:** Experience across multiple fields, testing methodologies, tools, and frameworks.
+- ⚖️ **Analytical Mindset:** Background in Law, Investigations, and Technology, with a strong eye for requirements and expectations.
+- 🛠️ **Core Skills:** Test design, test automation, clear documentation, and cross-functional collaboration.
+- ✨ **What Drives Me:** Building reliable, high-quality products through creative testing and continuous improvement.
+
+Always open to new challenges, learning better ways to work, and collaborating with teams that care about quality.
+
+
+---
+
 <div align="center">
 
 ## 🛠️ Tools & Technologies
