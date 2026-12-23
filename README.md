@@ -1,34 +1,18 @@
 
 
-# Hi, I am Senol 👋
 
-## About Me
-I'm a Software Development Engineer in Test (SDET) with a passion for testing and improving software quality. I have experience working with various testing methodologies, tools, and frameworks, and enjoy learning new things and collaborating with others to create better solutions. I'm always open to new ideas and challenges, and love being part of a team that values quality and innovation."
-
----
-
-<h2 align="center">From Inspection to Software Quality</h2>
-
-
-🧪 ISTQB® Certified Software QA Engineer with hands-on testing experience in multiple fields.  
-📚 Background in Law, Investigations and Technology, with a strong eye for requirements and expectations.  
-🛠️ Skilled in test design, test automation, documentation and cross-functional collaboration.   
-✨ Passionate about building high-quality products through creative testing and continuous improvement.  
-
----
-
-### Hi, I'm [Your Name] 👋
+<h1 align="center">Hi, I am Senol 👋</h1>
 
 I'm an **ISTQB® Certified SDET** who came to software quality through law and investigations. That background shapes how I test: I like digging into requirements, spotting the gaps between what’s written and what’s expected, and making sure nothing slips through the cracks.
 
 #### From Inspection to Software Quality
-- 🧪 **Hands-on QA & Testing:** Experience across multiple fields, testing methodologies, tools, and frameworks.
-- ⚖️ **Analytical Mindset:** Background in Law, Investigations, and Technology, with a strong eye for requirements and expectations.
-- 🛠️ **Core Skills:** Test design, test automation, clear documentation, and cross-functional collaboration.
-- ✨ **What Drives Me:** Building reliable, high-quality products through creative testing and continuous improvement.
+
+🧪 **Hands-on QA & Testing:** Experience across multiple fields, testing methodologies, tools, and frameworks.
+⚖️ **Analytical Mindset:** Background in Law, Investigations, and Technology, with a strong eye for requirements and expectations.
+🛠️ **Core Skills:** Test design, test automation, clear documentation, and cross-functional collaboration.
+✨ **What Drives Me:** Building reliable, high-quality products through creative testing and continuous improvement.
 
 Always open to new challenges, learning better ways to work, and collaborating with teams that care about quality.
-
 
 ---
 
