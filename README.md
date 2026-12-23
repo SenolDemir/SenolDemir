@@ -5,20 +5,18 @@
 ## About Me
 I'm a Software Development Engineer in Test (SDET) with a passion for testing and improving software quality. I have experience working with various testing methodologies, tools, and frameworks, and enjoy learning new things and collaborating with others to create better solutions. I'm always open to new ideas and challenges, and love being part of a team that values quality and innovation."
 
-<!--
-**SenolDemir/SenolDemir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## From Inspecting to Software Quality
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2 style="text-align:center;">From Inspecting to Software Quality</h2>
+
+
+🧪 ISTQB® Certified Software QA Engineer with hands-on testing experience in multiple fields.
+📚 Background in Law, Investigations and Technology, with a strong eye for requirements and expectations
+🛠️ Skilled in test design, test automation, documentation and cross-functional collaboration.
+✨ Passionate about building high-quality products through creative testing and continuous improvement.
+
 ---
 
 <div align="center">
