@@ -3,7 +3,7 @@
 
 <h1 align="center">Hi, I am Senol 👋</h1>
 
-I'm an **ISTQB® Certified SDET** who came to software quality through law and investigations. That background shapes how I test: I like digging into requirements, spotting the gaps between what’s written and what’s expected, and making sure nothing slips through the cracks.
+I'm an **ISTQB® Certified SDET** with a passion for testing and improving software quality. I like digging into requirements, spotting the gaps between what’s written and what’s expected, and making sure nothing slips through the cracks.
 
 #### From Inspection to Software Quality
 
